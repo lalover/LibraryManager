@@ -17,6 +17,9 @@ how to run it:
 - You can Delete the books or magazine by just selecting a book or magazine then pressing the delete button.
 - You can Borrow and Return the borrowed book or magazine.
 
+<img width="1010" height="686" alt="image" src="https://github.com/user-attachments/assets/f64fac17-3b1f-4bce-aec5-746cd9b53d28" />
+
+
 I am too mentally drained to make an UML class diagram even tho its prolly really easy to do
 
 Reflection:
